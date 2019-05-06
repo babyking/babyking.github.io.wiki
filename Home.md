@@ -1,2 +1,2 @@
-Welcome to the babyking.github.io wiki!
+### 临时起意,草稿,idea,摘录
 
